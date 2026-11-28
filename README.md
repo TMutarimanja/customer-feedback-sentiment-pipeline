@@ -30,7 +30,7 @@ Where it went wrong:
 ## Files
 
 - [`backend/lambda/`](backend/lambda/): the three Lambda functions
-- [`backend/infrastructure/`](backend/infrastructure/): AWS setup templates
+- [`backend/infrastructure/sam/template.yaml`](backend/infrastructure/sam/template.yaml): AWS setup (SAM template), deployed with [`deploy.sh`](backend/infrastructure/deploy.sh)
 - [`frontend-new/`](frontend-new/): dashboard
 - [`sample-data/`](sample-data/): demo feedback files
 - [`docs/`](docs/): project report, deployment guide and slides
